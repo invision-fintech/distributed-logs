@@ -8,7 +8,10 @@ If you accidentally pushed a secret: rotate it immediately (assume it's compromi
 ## Workflow
 1. Branch from `main`: `git checkout -b your-name/short-description`
 2. Commit small, push often
-3. Open a PR; CI must pass; one approval from `@invision-fintech/core` required
+3. Open a PR; the `gitleaks` check must be green and one approval from
+   `@invision-fintech/core` is required. If `gitleaks` fails, read the run log — it names
+   the file and commit it flagged. If it looks like a false positive, say so in the PR
+   rather than working around it.
 4. Squash-merge into `main`
 
 ## Naming
